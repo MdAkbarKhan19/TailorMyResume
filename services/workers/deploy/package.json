@@ -1,0 +1,35 @@
+{
+  "name": "workers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "lint": "eslint . --ext .ts",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@aws-lambda-powertools/logger": "^2.0.0",
+    "@aws-lambda-powertools/metrics": "^2.0.0",
+    "@aws-lambda-powertools/tracer": "^2.0.0",
+    "@aws-sdk/client-dynamodb": "^3.620.0",
+    "@aws-sdk/client-s3": "^3.620.0",
+    "@aws-sdk/client-sfn": "^3.620.0",
+    "@aws-sdk/client-sqs": "^3.620.0",
+    "@aws-sdk/client-textract": "^3.620.0",
+    "@aws-sdk/lib-dynamodb": "^3.620.0",
+    "docx": "^8.5.0",
+    "mammoth": "^1.7.0",
+    "openai": "^5.12.2",
+    "pino": "^9.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.0",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0"
+  }
+}

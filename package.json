@@ -1,0 +1,19 @@
+{
+  "name": "tailored-resume-monorepo",
+  "private": true,
+  "workspaces": ["infra", "services/*", "web"],
+  "scripts": {
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "dev": "pnpm --filter web dev",
+    "deploy:dev": "cd infra && pnpm cdk deploy --all --require-approval never",
+    "deploy:prod": "cd infra && pnpm cdk deploy --all --require-approval broadening",
+    "synth": "cd infra && pnpm cdk synth",
+    "diff": "cd infra && pnpm cdk diff"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

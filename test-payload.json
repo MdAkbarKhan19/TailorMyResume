@@ -1,0 +1,22 @@
+{
+  "requestContext": {
+    "requestId": "test-123",
+    "http": {
+      "method": "POST",
+      "path": "/generate"
+    },
+    "authorizer": {
+      "jwt": {
+        "claims": {
+          "sub": "test-user-id"
+        }
+      }
+    }
+  },
+  "headers": {
+    "authorization": "Bearer test-token",
+    "user-agent": "test-agent",
+    "content-type": "application/json"
+  },
+  "body": "{\"jobDescription\":\"Software Engineer\",\"resume\":\"test resume content\"}"
+}

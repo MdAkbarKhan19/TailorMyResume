@@ -1,0 +1,7 @@
+{
+  "jobId": "test-job-123",
+  "userId": "test-user",
+  "resumeS3Key": "resumes/test-user/test-job-123.pdf",
+  "jdText": "We are looking for a software engineer with Node.js experience",
+  "contentType": "application/pdf"
+}

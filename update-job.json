@@ -1,0 +1,5 @@
+{
+  ":status": {"S": "FAILED"},
+  ":errorMessage": {"S": "PDF format not supported by text extraction service. Please try a different PDF file."},
+  ":updatedAt": {"N": "1755166600"}
+}
